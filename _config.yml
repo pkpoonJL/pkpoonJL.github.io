@@ -105,3 +105,5 @@ deploy:
 # type: git
 # repo: https://github.com/pkpoonJL/pkpoonJL.github.io.git
 # branch: master
+markdown_it_plus:
+  rawLaTeX: true
